@@ -1,0 +1,6 @@
+interface:
+  display_name: "DTC Market Research"
+  short_description: "Cross-border DTC product research reports"
+  default_prompt: "Use $dtc-market-research to evaluate a DTC product for selected markets."
+policy:
+  allow_implicit_invocation: true

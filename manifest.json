@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-dtc-market-research",
+  "skills": [
+    {
+      "folder": "dtc-market-research",
+      "name": "dtc-market-research",
+      "description": "Cross-border DTC product selection and market research workflow. Use when the user asks to evaluate a DTC product, independent-site product opportunity, cross-border ecommerce item, Shopify/Meta/TikTok launch idea, or asks in Chinese for \"DTC选品调研\", \"跨境DTC调研\", \"市场容量/竞品/痛点/利润/合规/营销/物流\" reports. Produces a sourced Markdown report covering market size, competitors, user pain points, profit model, compliance, marketing, and logistics.",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 249,
+          "sha256": "f434d9029b7d9e12df8067650202bc78ded594160d4a556db1c6caaee714d1b6"
+        },
+        {
+          "path": "references/report-template.md",
+          "bytes": 5200,
+          "sha256": "be4f88771d2b46a3c7f9db2ad34060835a72882fb09d103549267da5c9bde54d"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 8547,
+          "sha256": "3411892c6ac855f41fe58b5185e7b55cd741185deadea42b5f1407eb5cd28c3d"
+        }
+      ],
+      "licenses": []
+    }
+  ]
+}
